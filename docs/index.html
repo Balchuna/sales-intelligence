@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Intelligence · Rafael Balchuna</title>
+<link rel="stylesheet" href="app.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg width="35" height="34" viewBox="0 0 35 34" aria-hidden="true"><path fill="#fa532c" d="M0 32V21h8v11zm12 0V12h8v20zm12 0V2h8v30z"/></svg>Sales Intelligence</div>
+<nav aria-label="Navegação principal"><button id="queue" aria-pressed="true">Prospecção</button><button id="report" aria-pressed="false">Resultados</button></nav>
+<span id="mode">Carregando…</span>
+</div></header>
+<main>
+<div id="warning" role="status"></div>
+<section id="desk">
+<div class="title"><h1>Fila de prospecção</h1><div class="actions">
+<button id="backup" hidden>Backup</button><button id="export">Exportar CSV</button>
+<button id="add" class="dark" hidden>Nova empresa</button></div></div>
+<div id="tools">
+<input id="search" type="search" placeholder="Buscar empresa, cidade ou serviço" aria-label="Buscar empresa, cidade ou serviço">
+<select id="stage" aria-label="Etapa"><option value="">Todas as etapas</option></select>
+<select id="source" aria-label="Origem"><option value="">Todas as origens</option></select>
+<button id="pending" aria-pressed="false">Até hoje</button>
+<span id="count" aria-live="polite"></span>
+</div>
+<div class="split"><section id="list" aria-label="Empresas"></section>
+<article id="detail" aria-label="Ficha da oportunidade"></article></div>
+</section>
+<section id="analysis" hidden></section>
+<footer>Rafael Balchuna <span>Sales Intelligence · v1.0</span></footer>
+</main>
+<dialog id="modal"><form id="form">
+<div class="title"><h2 id="heading"></h2><button type="button" id="close">Fechar</button></div>
+<div id="fields"></div><p id="error" role="alert"></p>
+<button type="submit" class="dark">Salvar</button>
+</form></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

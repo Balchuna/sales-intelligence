@@ -1,0 +1,1198 @@
+{
+  "rows": [
+    {
+      "id": 2,
+      "company": 2,
+      "offer": "Triagem por ambiente",
+      "stage": "Respondeu",
+      "task": "Combinar escopo",
+      "due": "2026-11-30",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 1,
+      "version": 4,
+      "name": "Estúdio Cedro",
+      "city": "Jundiaí",
+      "segment": "Móveis sob medida",
+      "source": "Indicação",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 10,
+      "first_cash": null,
+      "first_touch": "2026-09-25",
+      "first_reply": "2026-09-26",
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-26",
+          "event": "Resposta · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-25",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-25",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-24",
+          "event": "Prospecção",
+          "note": "10 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "company": 3,
+      "offer": "Agendamento por unidade",
+      "stage": "Em revisão",
+      "task": "Confirmar canal",
+      "due": "2026-12-01",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 2,
+      "version": 1,
+      "name": "Clínica Amora",
+      "city": "Campinas",
+      "segment": "Serviços",
+      "source": "Pesquisa web",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 15,
+      "first_cash": null,
+      "first_touch": null,
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-30",
+          "event": "Prospecção",
+          "note": "15 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "company": 4,
+      "offer": "Orçamento por fotos",
+      "stage": "Contatado",
+      "task": "Conferir retorno",
+      "due": "2026-12-01",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 3,
+      "version": 3,
+      "name": "Móveis Girassol",
+      "city": "Sorocaba",
+      "segment": "Automotivo",
+      "source": "Indicação",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 40,
+      "first_cash": null,
+      "first_touch": "2026-10-02",
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-10-02",
+          "event": "Contato · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-02",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Prospecção",
+          "note": "40 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "company": 5,
+      "offer": "Triagem por ambiente",
+      "stage": "Ganho",
+      "task": "Conferir saldo",
+      "due": "2026-12-02",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 4,
+      "version": 9,
+      "name": "Garagem Mirante",
+      "city": "São Paulo",
+      "segment": "Móveis sob medida",
+      "source": "Pesquisa web",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 2,
+      "booked": 90000,
+      "paid": 45000,
+      "minutes": 270,
+      "first_cash": "2026-10-08",
+      "first_touch": "2026-10-01",
+      "first_reply": "2026-10-02",
+      "latest_quote": 90000,
+      "history": [
+        {
+          "day": "2026-10-08",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 45000
+        },
+        {
+          "day": "2026-10-07",
+          "event": "Entrega",
+          "note": "240 min",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-06",
+          "event": "Aceite",
+          "note": "",
+          "cents": 90000
+        },
+        {
+          "day": "2026-10-04",
+          "event": "Proposta",
+          "note": "",
+          "cents": 90000
+        },
+        {
+          "day": "2026-10-03",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-02",
+          "event": "Resposta · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Prospecção",
+          "note": "30 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "company": 6,
+      "offer": "Agendamento por unidade",
+      "stage": "Pronto",
+      "task": "Revisar abordagem",
+      "due": "2026-12-02",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 5,
+      "version": 2,
+      "name": "Casa Canela",
+      "city": "Jundiaí",
+      "segment": "Serviços",
+      "source": "Indicação",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 45,
+      "first_cash": null,
+      "first_touch": null,
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-10-10",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-09",
+          "event": "Prospecção",
+          "note": "45 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "company": 7,
+      "offer": "Orçamento por fotos",
+      "stage": "Ganho",
+      "task": "Conferir saldo",
+      "due": "2026-12-03",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 6,
+      "version": 10,
+      "name": "Ateliê Boreal",
+      "city": "Campinas",
+      "segment": "Automotivo",
+      "source": "Pesquisa web",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 2,
+      "booked": 75000,
+      "paid": 75000,
+      "minutes": 320,
+      "first_cash": "2026-10-06",
+      "first_touch": "2026-09-30",
+      "first_reply": "2026-10-01",
+      "latest_quote": 75000,
+      "history": [
+        {
+          "day": "2026-10-18",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 37500
+        },
+        {
+          "day": "2026-10-06",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 37500
+        },
+        {
+          "day": "2026-10-06",
+          "event": "Entrega",
+          "note": "300 min",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-05",
+          "event": "Aceite",
+          "note": "",
+          "cents": 75000
+        },
+        {
+          "day": "2026-10-03",
+          "event": "Proposta",
+          "note": "",
+          "cents": 75000
+        },
+        {
+          "day": "2026-10-02",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Resposta · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Contato · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Prospecção",
+          "note": "20 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "company": 8,
+      "offer": "Triagem por ambiente",
+      "stage": "Respondeu",
+      "task": "Combinar escopo",
+      "due": "2026-12-03",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 7,
+      "version": 4,
+      "name": "Clínica Aurora",
+      "city": "Sorocaba",
+      "segment": "Móveis sob medida",
+      "source": "Indicação",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": "2026-10-03",
+      "first_reply": "2026-10-04",
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-10-04",
+          "event": "Resposta · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-03",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-03",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-02",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "company": 9,
+      "offer": "Agendamento por unidade",
+      "stage": "Contatado",
+      "task": "Conferir retorno",
+      "due": "2026-12-04",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 8,
+      "version": 3,
+      "name": "Oficina Limoeiro",
+      "city": "São Paulo",
+      "segment": "Serviços",
+      "source": "Pesquisa web",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": "2026-09-29",
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-29",
+          "event": "Contato · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-28",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "company": 10,
+      "offer": "Orçamento por fotos",
+      "stage": "Ganho",
+      "task": "Conferir saldo",
+      "due": "2026-12-04",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 9,
+      "version": 10,
+      "name": "Marcenaria Cambuí",
+      "city": "Jundiaí",
+      "segment": "Automotivo",
+      "source": "Indicação",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 2,
+      "booked": 120000,
+      "paid": 120000,
+      "minutes": 585,
+      "first_cash": "2026-09-30",
+      "first_touch": "2026-09-24",
+      "first_reply": "2026-09-25",
+      "latest_quote": 120000,
+      "history": [
+        {
+          "day": "2026-10-12",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Entrega",
+          "note": "570 min",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Aceite",
+          "note": "",
+          "cents": 120000
+        },
+        {
+          "day": "2026-09-27",
+          "event": "Proposta",
+          "note": "",
+          "cents": 120000
+        },
+        {
+          "day": "2026-09-26",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-25",
+          "event": "Resposta · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-24",
+          "event": "Contato · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-24",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-23",
+          "event": "Prospecção",
+          "note": "15 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "company": 11,
+      "offer": "Triagem por ambiente",
+      "stage": "Contatado",
+      "task": "Conferir retorno",
+      "due": "2026-12-05",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 10,
+      "version": 3,
+      "name": "Espaço Anil",
+      "city": "Campinas",
+      "segment": "Móveis sob medida",
+      "source": "Pesquisa web",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": "2026-09-26",
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-26",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-26",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-25",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "company": 12,
+      "offer": "Agendamento por unidade",
+      "stage": "Contatado",
+      "task": "Conferir retorno",
+      "due": "2026-12-05",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 11,
+      "version": 3,
+      "name": "Studio Jasmim",
+      "city": "Sorocaba",
+      "segment": "Serviços",
+      "source": "Indicação",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": "2026-09-30",
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-30",
+          "event": "Contato · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "company": 13,
+      "offer": "Orçamento por fotos",
+      "stage": "Perdido",
+      "task": "Encerrada",
+      "due": "",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 12,
+      "version": 6,
+      "name": "Oficina Pomar",
+      "city": "São Paulo",
+      "segment": "Automotivo",
+      "source": "Pesquisa web",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 1,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 10,
+      "first_cash": null,
+      "first_touch": "2026-10-01",
+      "first_reply": "2026-10-02",
+      "latest_quote": 60000,
+      "history": [
+        {
+          "day": "2026-10-08",
+          "event": "Nota",
+          "note": "Perdido",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-03",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-02",
+          "event": "Resposta · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Contato · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-01",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Prospecção",
+          "note": "10 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "company": 14,
+      "offer": "Triagem por ambiente",
+      "stage": "Ganho",
+      "task": "Conferir saldo",
+      "due": "2026-12-06",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 13,
+      "version": 10,
+      "name": "Móveis Abacate",
+      "city": "Jundiaí",
+      "segment": "Móveis sob medida",
+      "source": "Indicação",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 2,
+      "booked": 75000,
+      "paid": 75000,
+      "minutes": 610,
+      "first_cash": "2026-10-18",
+      "first_touch": "2026-10-10",
+      "first_reply": "2026-10-11",
+      "latest_quote": 75000,
+      "history": [
+        {
+          "day": "2026-10-28",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 37500
+        },
+        {
+          "day": "2026-10-18",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 37500
+        },
+        {
+          "day": "2026-10-16",
+          "event": "Entrega",
+          "note": "600 min",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-15",
+          "event": "Aceite",
+          "note": "",
+          "cents": 75000
+        },
+        {
+          "day": "2026-10-13",
+          "event": "Proposta",
+          "note": "",
+          "cents": 75000
+        },
+        {
+          "day": "2026-10-12",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-11",
+          "event": "Resposta · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-10",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-10",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-09",
+          "event": "Prospecção",
+          "note": "10 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "company": 15,
+      "offer": "Agendamento por unidade",
+      "stage": "Ganho",
+      "task": "Conferir saldo",
+      "due": "2026-12-07",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 14,
+      "version": 10,
+      "name": "Estúdio Coral",
+      "city": "Campinas",
+      "segment": "Serviços",
+      "source": "Pesquisa web",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 2,
+      "booked": 120000,
+      "paid": 120000,
+      "minutes": 280,
+      "first_cash": "2026-10-04",
+      "first_touch": "2026-09-24",
+      "first_reply": "2026-09-25",
+      "latest_quote": 120000,
+      "history": [
+        {
+          "day": "2026-10-12",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-04",
+          "event": "Pagamento",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Entrega",
+          "note": "240 min",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Aceite",
+          "note": "",
+          "cents": 120000
+        },
+        {
+          "day": "2026-09-27",
+          "event": "Proposta",
+          "note": "",
+          "cents": 120000
+        },
+        {
+          "day": "2026-09-26",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-25",
+          "event": "Resposta · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-24",
+          "event": "Contato · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-24",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-23",
+          "event": "Prospecção",
+          "note": "40 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "company": 16,
+      "offer": "Orçamento por fotos",
+      "stage": "Proposta",
+      "task": "Revisar proposta",
+      "due": "2026-12-07",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 15,
+      "version": 5,
+      "name": "Clínica Verbena",
+      "city": "Sorocaba",
+      "segment": "Automotivo",
+      "source": "Indicação",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 1,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 10,
+      "first_cash": null,
+      "first_touch": "2026-10-08",
+      "first_reply": "2026-10-09",
+      "latest_quote": 60000,
+      "history": [
+        {
+          "day": "2026-10-10",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-10-09",
+          "event": "Resposta · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-08",
+          "event": "Contato · E-mail",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-08",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-10-07",
+          "event": "Prospecção",
+          "note": "10 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "company": 17,
+      "offer": "Triagem por ambiente",
+      "stage": "Contatado",
+      "task": "Conferir retorno",
+      "due": "2026-12-08",
+      "draft": "Olá! Quem pede um móvel sob medida já informa o ambiente e as medidas na primeira conversa?",
+      "priority": 16,
+      "version": 3,
+      "name": "Garagem Ipê",
+      "city": "São Paulo",
+      "segment": "Móveis sob medida",
+      "source": "Pesquisa web",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · WhatsApp",
+      "link1": "",
+      "link2": "",
+      "evidence": "A galeria mostra ambientes residenciais. O pedido de orçamento pode começar com o cômodo e as medidas aproximadas.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": "2026-09-30",
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-30",
+          "event": "Contato · WhatsApp",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "company": 18,
+      "offer": "Agendamento por unidade",
+      "stage": "Perdido",
+      "task": "Encerrada",
+      "due": "",
+      "draft": "Olá! Os clientes já indicam qual unidade preferem ao pedir um horário?",
+      "priority": 17,
+      "version": 6,
+      "name": "Casa Junco",
+      "city": "Jundiaí",
+      "segment": "Serviços",
+      "source": "Indicação",
+      "grade": "B",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · Telefone",
+      "link1": "",
+      "link2": "",
+      "evidence": "Há duas unidades na mesma cidade. Confirmar se a equipe recebe pedidos para a unidade errada.",
+      "checked": "",
+      "versions": 1,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 15,
+      "first_cash": null,
+      "first_touch": "2026-09-28",
+      "first_reply": "2026-09-29",
+      "latest_quote": 60000,
+      "history": [
+        {
+          "day": "2026-10-05",
+          "event": "Nota",
+          "note": "Perdido",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-30",
+          "event": "Proposta",
+          "note": "",
+          "cents": 60000
+        },
+        {
+          "day": "2026-09-29",
+          "event": "Resposta · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-28",
+          "event": "Contato · Telefone",
+          "note": "",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-28",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-27",
+          "event": "Prospecção",
+          "note": "15 min",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "company": 1,
+      "offer": "Orçamento por fotos",
+      "stage": "Pronto",
+      "task": "Revisar abordagem",
+      "due": "2026-11-30",
+      "draft": "Oi! Quando alguém pede orçamento de pintura, quais fotos vocês precisam solicitar depois?",
+      "priority": 100,
+      "version": 2,
+      "name": "Oficina Horizonte",
+      "city": "São Paulo",
+      "segment": "Automotivo",
+      "source": "Pesquisa web",
+      "grade": "A",
+      "score": null,
+      "site": "",
+      "contact": "Canal fictício · E-mail",
+      "link1": "",
+      "link2": "",
+      "evidence": "O formulário de orçamento pede o modelo do carro. Vale perguntar se as fotos chegam no primeiro contato.",
+      "checked": "",
+      "versions": 0,
+      "booked": 0,
+      "paid": 0,
+      "minutes": 35,
+      "first_cash": null,
+      "first_touch": null,
+      "first_reply": null,
+      "latest_quote": null,
+      "history": [
+        {
+          "day": "2026-09-21",
+          "event": "Nota",
+          "note": "Pronto",
+          "cents": 0
+        },
+        {
+          "day": "2026-09-20",
+          "event": "Prospecção",
+          "note": "35 min",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "WhatsApp",
+      "companies": 6,
+      "replies": 4,
+      "quotes": 2,
+      "wins": 2,
+      "paid": 120000,
+      "minutes": 995,
+      "hourly": 7236.0,
+      "median_days": 7.5
+    },
+    {
+      "channel": "E-mail",
+      "companies": 5,
+      "replies": 4,
+      "quotes": 4,
+      "wins": 2,
+      "paid": 195000,
+      "minutes": 965,
+      "hourly": 12124.0,
+      "median_days": 6.0
+    },
+    {
+      "channel": "Telefone",
+      "companies": 4,
+      "replies": 2,
+      "quotes": 2,
+      "wins": 1,
+      "paid": 120000,
+      "minutes": 365,
+      "hourly": 19726.0,
+      "median_days": 10.0
+    }
+  ],
+  "today": "2026-11-30"
+}
