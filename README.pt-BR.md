@@ -8,6 +8,8 @@
 
 ![Lista de empresas fictícias, próxima ação e ficha comercial](painel.png)
 
+Na aba Resultados, cada empresa aparece do primeiro contato ao pagamento. Arraste a janela de observação e o caixa por hora de cada canal é refeito com as mesmas regras do SQL.
+
 ## Leitura do exemplo
 
 As 18 empresas são fictícias. Quinze completaram a janela de 30 dias desde o primeiro contato. Os números abaixo servem para testar decisões, sem representar a carteira ou a renda de uma pessoa.

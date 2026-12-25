@@ -80,6 +80,7 @@ function results(){
   $('analysis').innerHTML='<div class="title"><h1>Resultados comerciais</h1><span>Até '+date(data.today)+'</span></div>'+
     '<div class="totals">'+values.map(([k,v])=>'<div>'+k+'<strong>'+v+'</strong></div>').join('')+'</div>'+
     '<p>'+touched+(touched===1?' empresa contatada · ':' empresas contatadas · ')+replied+' com resposta · '+rows.filter(r=>r.versions).length+' com proposta · '+rows.filter(r=>r.booked).length+' com aceite · '+(total('minutes')/60).toLocaleString('pt-BR',{maximumFractionDigits:1})+' h de trabalho</p>'+
+    (touched?'<h2>Do primeiro contato ao dinheiro</h2><p>Cada linha é uma empresa, contada em dias desde o primeiro contato. Arraste a janela: o que acontece depois dela não entra na conta do canal.</p><div id="flow"></div><label class="window">Janela de observação: <output id="days"></output><input type="range" id="window" min="1" max="'+flowMax()+'" value="30"></label><p class="legend">'+Object.entries(marks).map(([k,[d,c]])=>'<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><path class="'+c+'" d="'+d+'"/></svg>'+k+'</span>').join('')+'</p>':'')+
     '<h2>Primeiros 30 dias por canal</h2><p>O primeiro contato define o canal. Só entram empresas com 30 dias de observação completos. A receita por hora inclui prospecção, entrega e retrabalho.</p>'+
     (data.channels.length?'<div class="scroll"><table><thead><tr><th>Canal</th><th>Respostas</th><th>Aceites por oportunidade</th><th>Mediana até receber</th><th>Recebido</th><th>Por hora</th></tr></thead><tbody>'+
     data.channels.map(c=>'<tr><td>'+esc(c.channel)+'</td><td>'+ratio(c.replies,c.companies)+'</td><td>'+ratio(c.wins,c.quotes)+'</td><td>'+(c.median_days==null?'—':String(c.median_days).replace('.',',')+' dias')+'</td><td>'+brl(c.paid)+'</td><td>'+brl(c.hourly)+'</td></tr>').join('')+
@@ -87,6 +88,63 @@ function results(){
     '<div class="task">Ainda não há empresas com 30 dias de histórico após o primeiro contato.</div>')+
     '<h2>Distribuição da carteira</h2><div class="scroll"><table><thead><tr><th>Etapa atual</th><th>Empresas</th><th>Participação</th></tr></thead><tbody>'+
     stages.map(s=>{const n=rows.filter(r=>r.stage===s).length;return n?'<tr><td>'+s+'</td><td>'+n+'</td><td><meter aria-label="Participação" value="'+n+'" max="'+rows.length+'"></meter>'+Math.round(n/rows.length*100)+'%</td></tr>':''}).join('')+'</tbody></table></div>'
+  if($('window')){$('window').oninput=flow;$('flow').onclick=e=>{const lane=e.target.closest('[data-id]');if(lane)openRecord(Number(lane.dataset.id))};flow()}
+}
+// Linha do tempo por empresa. A conta repete sql/channels.sql, com a janela no lugar dos 30 dias.
+const marks={Contato:['M0-5A5 5 0 1 1 0 5A5 5 0 1 1 0-5Z','m-contact'],Resposta:['M0-4A4 4 0 1 1 0 4A4 4 0 1 1 0-4Z','m-reply'],
+  Proposta:['M0-6L6 0L0 6L-6 0Z','m-quote'],Aceite:['M-5-5H5V5H-5Z','m-win'],Pagamento:['M0-7A7 7 0 1 1 0 7A7 7 0 1 1 0-7Z','m-paid'],Perdido:['M-5-5L5 5M5-5L-5 5','m-lost']}
+const between=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5)
+function lanes(){
+  return data.rows.filter(r=>r.first_touch).map(r=>{
+    const events=r.history.map(h=>({kind:h.event.split(' · ')[0],channel:h.event.split(' · ')[1],day:between(r.first_touch,h.day),cents:h.cents,note:h.note}))
+    if(events.every(e=>e.kind!=='Perdido')&&r.stage==='Perdido'){const lost=r.history.find(h=>/^Perdido( ·|$)/.test(h.note));if(lost)events.push({kind:'Perdido',day:between(r.first_touch,lost.day)})}
+    return {id:r.id,name:r.name,events,channel:events.filter(e=>e.kind==='Contato').sort((a,b)=>a.day-b.day)[0]?.channel||'Outro',age:between(r.first_touch,data.today)}
+  })
+}
+const flowMax=()=>Math.max(30,Math.min(90,Math.max(...lanes().map(l=>l.age),30)))
+function channelTotals(all,days){
+  const out={}
+  for(const lane of all){
+    const c=out[lane.channel]??={companies:0,replies:0,paid:0,minutes:0,young:0}
+    if(lane.age<days-1){c.young++;continue}
+    c.companies++
+    const inside=lane.events.filter(e=>e.day>=0&&e.day<days)
+    c.replies+=inside.some(e=>e.kind==='Resposta')
+    c.paid+=inside.reduce((s,e)=>s+(e.kind==='Pagamento'?e.cents:0),0)
+    c.minutes+=lane.events.reduce((s,e)=>s+(e.day<days?Number(/^(\d+) min/.exec(e.note||'')?.[1]||0):0),0)
+  }
+  for(const c of Object.values(out))c.hourly=c.minutes?Math.round(c.paid*60/c.minutes):null
+  return out
+}
+function flow(){
+  const days=Number($('window').value),all=lanes(),totals=channelTotals(all,days),max=flowMax()
+  const phone=innerWidth<700,W=phone?430:1130,left=phone?12:170,right=16,row=phone?40:30,x=d=>left+Math.max(0,d)/max*(W-left-right)
+  $('days').textContent=days+(days===1?' dia':' dias')
+  let y=26,body=''
+  for(let d=0;d<=max;d+=max>45?15:10)body+='<text class="tick" x="'+x(d)+'" y="14">'+(d?d+' dias':'contato')+'</text><path class="grid" d="M'+x(d)+' 20V@"/>'
+  const channels=Object.keys(totals).sort((a,b)=>(totals[b].hourly??-1)-(totals[a].hourly??-1))
+  for(const name of channels){
+    const t=totals[name]
+    y+=34
+    body+='<text class="channel" x="0" y="'+y+'">'+esc(name)+'</text><text class="rate" x="'+(W-right)+'" y="'+y+'">'+(t.companies?brl(t.hourly)+' por hora · '+brl(t.paid)+' de '+t.companies+(t.companies===1?' empresa':' empresas'):'janela ainda aberta')+'</text>'
+    y+=8
+    const paid=l=>l.events.reduce((s,e)=>s+(e.kind==='Pagamento'?e.cents:0),0)
+    for(const lane of all.filter(l=>l.channel===name).sort((a,b)=>paid(b)-paid(a)||b.events.length-a.events.length)){
+      const shown=lane.events.filter(e=>marks[e.kind]&&e.day>=0).sort((a,b)=>a.day-b.day),mid=y+row-(phone?10:15)
+      const seen={},last=shown.at(-1)?.day||0
+      body+='<g class="lane" data-id="'+lane.id+'"><title>'+esc(lane.name)+': '+esc(shown.map(e=>e.kind+' no dia '+e.day+(e.cents?' ('+brl(e.cents)+')':'')).join(', '))+'</title>'+
+        '<rect class="hit" x="0" y="'+y+'" width="'+W+'" height="'+row+'"/><text class="name" x="0" y="'+(phone?y+13:mid+4)+'">'+esc(lane.name)+'</text>'+
+        '<path class="track" d="M'+x(0)+' '+mid+'H'+x(last)+'"/>'+
+        shown.map(e=>{const n=seen[e.day]=(seen[e.day]??-1)+1;return '<path class="'+marks[e.kind][1]+(e.day<days?'':' out')+'" transform="translate('+(x(e.day)+n*6)+' '+mid+')" d="'+marks[e.kind][0]+'"/>'}).join('')+'</g>'
+      y+=row
+    }
+  }
+  $('flow').innerHTML='<svg viewBox="0 0 '+W+' '+(y+10)+'" role="img" aria-label="Eventos de cada empresa por dia desde o primeiro contato. A tabela abaixo traz os totais em 30 dias.">'+
+    '<rect class="after" x="'+x(days)+'" y="20" width="'+Math.max(0,W-right-x(days))+'" height="'+(y-14)+'"/>'+body.replaceAll('@',y+6)+'<path class="cut" d="M'+x(days)+' 20V'+(y+6)+'"/></svg>'
+}
+function openRecord(id){
+  reset();selected=id;render();$('queue').onclick();$('desk').classList.add('open')
+  document.querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
 }
 function input(label,name,value='',type='text',opts=''){
   return '<label>'+label+(type==='area'?'<textarea rows="4" name="'+name+'">'+esc(value)+'</textarea>':

@@ -131,3 +131,30 @@ input,textarea,select{font-size:16px}
 meter{width:clamp(70px,13vw,210px);height:15px;margin-right:18px;vertical-align:middle;accent-color:var(--green)}
 meter::-webkit-meter-bar{background:#e7ebe6;border:none;border-radius:2px}
 meter::-webkit-meter-optimum-value{background:var(--green)}
+
+#flow{margin-top:18px}
+#flow svg{display:block;width:100%;height:auto}
+#flow text{font:500 14px "DM Sans",sans-serif;fill:var(--ink)}
+#flow .tick{fill:var(--muted);font-size:13px;text-anchor:middle}
+#flow .channel{font:750 19px var(--display)}
+#flow .rate{text-anchor:end;font-weight:700;fill:var(--green)}
+.grid{stroke:var(--line);fill:none}
+.track{stroke:#9aa69d;stroke-width:2;fill:none}
+.after{fill:#eceae0}
+.cut{stroke:#f4542e;stroke-width:2.5;fill:none}
+.lane{cursor:pointer}
+.hit{fill:transparent}
+.lane:hover .hit{fill:var(--tint)}
+.m-contact{fill:var(--paper);stroke:var(--ink);stroke-width:2}
+.m-reply{fill:var(--ink)}
+.m-quote{fill:#46598e}
+.m-win{fill:#f4542e}
+.m-paid{fill:var(--green)}
+.m-lost{stroke:var(--accent);stroke-width:2.5;fill:none}
+.out{opacity:.28}
+.window{max-width:none;margin-top:10px}
+.window output{font:750 20px var(--display);margin-left:4px}
+.window input[type=range]{accent-color:#f4542e;padding:0;border:0;background:none;min-height:34px;margin:4px 0 0}
+@media(min-width:700px){.window input[type=range]{margin-left:14.5%;width:84.6%}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
+.legend svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px}

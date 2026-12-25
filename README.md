@@ -22,6 +22,8 @@ All 18 companies are fictional. 15 of them completed the 30-day window after fir
 
 Phone wins on cash per hour, but on **a single contract**. Email brings in more cash and pays sooner. With 15 companies in different segments, the honest answer is to keep testing with comparable offers, not to pick a winner.
 
+The results tab draws every company from first contact to payment. Drag the observation window and the cash per hour of each channel is recomputed with the same rules as the SQL.
+
 ## The SQL problem inside it
 
 One deal has many contacts, many quote revisions, many payments and many time entries. Joining them directly multiplies the money: two quote versions and three payments become six rows.
