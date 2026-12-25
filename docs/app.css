@@ -154,7 +154,7 @@ meter::-webkit-meter-optimum-value{background:var(--green)}
 .out{opacity:.28}
 .window{max-width:none;margin-top:10px}
 .window output{font:750 20px var(--display);margin-left:4px}
-.window input[type=range]{accent-color:#f4542e;padding:0;border:0;background:none;min-height:34px;margin:4px 0 0}
+.window input[type=range]{accent-color:var(--accent);padding:0;border:0;background:none;min-height:34px;margin:4px 0 0}
 @media(min-width:700px){.window input[type=range]{margin-left:14.5%;width:84.6%}}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
 .legend svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px}

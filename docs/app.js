@@ -269,5 +269,6 @@ async function init(){
     }
   }
   render()
+  if(location.hash==='#resultados')$('report').onclick()
 }
 init().catch(()=>{$('warning').textContent='Não foi possível abrir a base. Confira o servidor e recarregue a página.'})
