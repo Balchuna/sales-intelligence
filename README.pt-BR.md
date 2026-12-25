@@ -10,6 +10,8 @@
 
 Na aba Resultados, cada empresa aparece do primeiro contato ao pagamento. Arraste a janela de observação e o caixa por hora de cada canal é refeito com as mesmas regras do SQL.
 
+[![Linha do tempo das empresas fictícias, do primeiro contato ao pagamento](linha-do-tempo.png)](https://balchuna.github.io/sales-intelligence/#resultados)
+
 ## Leitura do exemplo
 
 As 18 empresas são fictícias. Quinze completaram a janela de 30 dias desde o primeiro contato. Os números abaixo servem para testar decisões, sem representar a carteira ou a renda de uma pessoa.

@@ -24,6 +24,8 @@ Phone wins on cash per hour, but on **a single contract**. Email brings in more 
 
 The results tab draws every company from first contact to payment. Drag the observation window and the cash per hour of each channel is recomputed with the same rules as the SQL.
 
+[![Timeline of fictional companies from first contact to payment](linha-do-tempo.png)](https://balchuna.github.io/sales-intelligence/#resultados)
+
 ## The SQL problem inside it
 
 One deal has many contacts, many quote revisions, many payments and many time entries. Joining them directly multiplies the money: two quote versions and three payments become six rows.
