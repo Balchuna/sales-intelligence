@@ -1,6 +1,11 @@
 *
 !/.gitignore
 !/README.md
+!/README.pt-BR.md
+!/LICENSE
+!/.github/
+!/.github/workflows/
+!/.github/workflows/*.yml
 !/DESIGN.md
 !/app.py
 !/example.py
