@@ -158,3 +158,4 @@ meter::-webkit-meter-optimum-value{background:var(--green)}
 @media(min-width:700px){.window input[type=range]{margin-left:14.5%;width:84.6%}}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
 .legend svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px}
+#flow .tick.first{text-anchor:start}

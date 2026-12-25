@@ -121,12 +121,12 @@ function flow(){
   const phone=innerWidth<700,W=phone?430:1130,left=phone?12:170,right=16,row=phone?40:30,x=d=>left+Math.max(0,d)/max*(W-left-right)
   $('days').textContent=days+(days===1?' dia':' dias')
   let y=26,body=''
-  for(let d=0;d<=max;d+=max>45?15:10)body+='<text class="tick" x="'+x(d)+'" y="14">'+(d?d+' dias':'contato')+'</text><path class="grid" d="M'+x(d)+' 20V@"/>'
+  for(let d=0;d<=max;d+=max>45?15:10)body+='<text class="tick'+(d||!phone?'':' first')+'" x="'+(d||!phone?x(d):0)+'" y="14">'+(d?d+' dias':'contato')+'</text><path class="grid" d="M'+x(d)+' 20V@"/>'
   const channels=Object.keys(totals).sort((a,b)=>(totals[b].hourly??-1)-(totals[a].hourly??-1))
   for(const name of channels){
     const t=totals[name]
     y+=34
-    body+='<text class="channel" x="0" y="'+y+'">'+esc(name)+'</text><text class="rate" x="'+(W-right)+'" y="'+y+'">'+(t.companies?brl(t.hourly)+' por hora · '+brl(t.paid)+' de '+t.companies+(t.companies===1?' empresa':' empresas'):'janela ainda aberta')+'</text>'
+    body+='<text class="channel" x="0" y="'+y+'">'+esc(name)+'</text><text class="rate" x="'+(W-right)+'" y="'+y+'">'+(t.companies?brl(t.hourly)+' por hora'+(phone?'':' · '+brl(t.paid)+' de '+t.companies+(t.companies===1?' empresa':' empresas')):'janela ainda aberta')+'</text>'
     y+=8
     const paid=l=>l.events.reduce((s,e)=>s+(e.kind==='Pagamento'?e.cents:0),0)
     for(const lane of all.filter(l=>l.channel===name).sort((a,b)=>paid(b)-paid(a)||b.events.length-a.events.length)){
